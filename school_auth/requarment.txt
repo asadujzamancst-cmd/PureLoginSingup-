@@ -1,0 +1,17 @@
+'''
+mkdir school_auth
+cd school_auth
+python -m venv env
+env\Scripts\activate   # (Windows)
+pip install django djangorestframework djangorestframework-simplejwt
+django-admin startproject backend .
+python manage.py startapp accounts
+mkdir school_auth
+cd school_auth
+python -m venv env
+env\Scripts\activate   # (Windows)
+pip install django djangorestframework djangorestframework-simplejwt
+django-admin startproject backend .
+python manage.py startapp accounts
+'''
+ django-cors-headers
